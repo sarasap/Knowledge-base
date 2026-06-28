@@ -1,6 +1,6 @@
 ---
-title: Welcome to Quartz
+title: Welcome to Knowledge Base
 ---
 
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+This is a notes app for all the projects and preparations done.
+Includes SQL, System design and Leetcode patterns.
